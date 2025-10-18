@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+.cta-buttons{
+   padding-bottom: 100%;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #bd3434;
+
+}
+
+body {
+    padding-top: 60px;
+}
+
+.tituloH1 {
+    padding-top: 25%;
+    margin-top: auto;
+    text-align: center;
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    color: #ecf0f1;
+    z-index: 1;
+    font-size: 4rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5)
+}
+
+.tituloH2 {
+    padding-top: 30%;
+    margin-top: auto;
+    text-align: center;
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    color: #ecf0f1;
+    z-index: 1;
+    font-size: normal;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5)
+}
+
+.video-fundo-container {
+    /* Posição: Fica fixo na tela, mesmo com rolagem */
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 80%;
+    height: 80%;
+    /* width: 100vw;
+    /* 100% da largura da tela */
+    /*height: 100vh;*/
+    /* 100% da altura da tela */
+
+    /* Z-index: Garante que ele fique ATRÁS de todo o resto */
+    z-index: -1;
+}
+
+.header-fixo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #bd3434;
+    z-index: 1000;
+    border-bottom: 5px;
+}
+
+.navbar {
+
+    display: flex;
+    justify-content: space-between;
+    height: 55x;
+    padding: 0 20px;
+}
+
+.logo {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* ------------------------------------------- */
+/* ESTILOS DOS LINKS */
+/* ------------------------------------------- */
+.nav-links {
+    list-style: none;
+    display: flex;
+    /* Links lado a lado */
+}
+
+.nav-links li {
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ecf0f1;
+    padding: 15px 5px;
+    display: block;
+    transition: color 0.3s;
+    align-items: center;
+}
+
+.nav-links a:hover {
+    color: #e74c3c;
+    /* Cor de destaque ao passar o mouse */
+}
+
+/* O ícone de hambúrguer deve ser escondido no desktop */
+.menu-hamburguer {
+    display: none;
+}
+
+/* 1. O Contêiner do Vídeo de Fundo */
+
+
+/* 2. O Vídeo em si */
+#video-fundo {
+    width: 100%;
+    height: 100%;
+
+    /* Garante que o vídeo cubra toda a área, sem distorcer (corta o excesso) */
+    object-fit: cover;
+
+    /* A MÁGICA DO DESFOQUE! */
+    filter: blur(3px) brightness(0.7);
+    /* Ajuste '8px' para mais ou menos desfoque */
+
+    /* Opcional: Diminui o brilho para o texto ficar mais legível */
+    /* filter: blur(8px) brightness(0.7); */
+}
+
+/* 3. O Overlay (Camada Escura) - DICA PRO! */
+/* Isso é essencial para que o texto branco seja legível */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Preto com 40% de opacidade */
+
+    /* Deve ficar acima do vídeo (que está no container), mas atrás do conteúdo */
+    /* Como está dentro do container, não precisa de z-index */
+}
+
+/* 4. O Conteúdo Principal (Seu texto, botões, etc.) */
+.conteudo-principal {
+    /* Posição relativa para que o z-index funcione */
+    position: relative;
+    z-index: 1;
+    /* Garante que fique NA FRENTE do vídeo */
+
+    color: white;
+    /* Cor do texto */
+    text-align: center;
+    padding: 50px;
+
+    /* Sombra no texto para melhorar ainda mais a legibilidade */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
